@@ -1,0 +1,26 @@
+nom_commun,espece,genre,famille,ordre,classe,embranchement,regne
+Lion,Panthera leo,Panthera,Felidae,Carnivora,Mammalia,Chordata,Animalia
+Tigre,Panthera tigris,Panthera,Felidae,Carnivora,Mammalia,Chordata,Animalia
+Leopard,Panthera pardus,Panthera,Felidae,Carnivora,Mammalia,Chordata,Animalia
+Chat domestique,Felis catus,Felis,Felidae,Carnivora,Mammalia,Chordata,Animalia
+Loup gris,Canis lupus,Canis,Canidae,Carnivora,Mammalia,Chordata,Animalia
+Coyote,Canis latrans,Canis,Canidae,Carnivora,Mammalia,Chordata,Animalia
+Renard roux,Vulpes vulpes,Vulpes,Canidae,Carnivora,Mammalia,Chordata,Animalia
+Ours brun,Ursus arctos,Ursus,Ursidae,Carnivora,Mammalia,Chordata,Animalia
+Ours polaire,Ursus maritimus,Ursus,Ursidae,Carnivora,Mammalia,Chordata,Animalia
+Humain,Homo sapiens,Homo,Hominidae,Primates,Mammalia,Chordata,Animalia
+Chimpanze,Pan troglodytes,Pan,Hominidae,Primates,Mammalia,Chordata,Animalia
+Gorille,Gorilla gorilla,Gorilla,Hominidae,Primates,Mammalia,Chordata,Animalia
+Macaque rhesus,Macaca mulatta,Macaca,Cercopithecidae,Primates,Mammalia,Chordata,Animalia
+Souris domestique,Mus musculus,Mus,Muridae,Rodentia,Mammalia,Chordata,Animalia
+Rat brun,Rattus norvegicus,Rattus,Muridae,Rodentia,Mammalia,Chordata,Animalia
+Elephant d'Afrique,Loxodonta africana,Loxodonta,Elephantidae,Proboscidea,Mammalia,Chordata,Animalia
+Aigle royal,Aquila chrysaetos,Aquila,Accipitridae,Accipitriformes,Aves,Chordata,Animalia
+Faucon pelerin,Falco peregrinus,Falco,Falconidae,Falconiformes,Aves,Chordata,Animalia
+Moineau domestique,Passer domesticus,Passer,Passeridae,Passeriformes,Aves,Chordata,Animalia
+Crocodile du Nil,Crocodylus niloticus,Crocodylus,Crocodylidae,Crocodilia,Reptilia,Chordata,Animalia
+Tortue verte,Chelonia mydas,Chelonia,Cheloniidae,Testudines,Reptilia,Chordata,Animalia
+Grenouille rousse,Rana temporaria,Rana,Ranidae,Anura,Amphibia,Chordata,Animalia
+Saumon atlantique,Salmo salar,Salmo,Salmonidae,Salmoniformes,Actinopterygii,Chordata,Animalia
+Abeille domestique,Apis mellifera,Apis,Apidae,Hymenoptera,Insecta,Arthropoda,Animalia
+Coccinelle a sept points,Coccinella septempunctata,Coccinella,Coccinellidae,Coleoptera,Insecta,Arthropoda,Animalia

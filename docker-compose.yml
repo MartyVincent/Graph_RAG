@@ -1,0 +1,13 @@
+services:
+  neo4j:
+    image: neo4j:5.26
+    ports:
+      - "7474:7474"   # interface web Neo4j Browser
+      - "7687:7687"   # protocole Bolt, pour la connexion depuis Python
+    environment:
+      - NEO4J_AUTH=neo4j/Graphrag  # utilisateur/mot de passe, min 8 caracteres
+    volumes:
+      - neo4j_data:/data   # persistance du graphe
+
+volumes:
+  neo4j_data:

@@ -1,0 +1,24 @@
+# Secrets et environnement
+.env
+
+# Environnements virtuels Python
+venv/
+.venv/
+env/
+
+# Caches Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Notebooks Jupyter
+.ipynb_checkpoints/
+
+# Données locales de Neo4j (si jamais tu utilises un volume monté sur disque)
+neo4j/data/
+neo4j/logs/
+
+# Fichiers d'environnement de developpement
+.DS_Store
+.idea/
+.vscode/
